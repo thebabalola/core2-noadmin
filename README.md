@@ -1,4 +1,4 @@
-# StrataForge - Base Token Creation Platform
+# TheStracts - Base Token Creation Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Base](https://img.shields.io/badge/Blockchain-Base-blue.svg)](https://base.org)
